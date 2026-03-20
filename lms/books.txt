@@ -1,0 +1,4 @@
+ISBN001,Java Programming,James Gosling,800.0,5,0
+ISBN002,Clean Code,Robert Martin,1200.0,3,0
+ISBN003,Data Structures,Ellis Horowitz,600.0,10,0
+ISBN004,Design Patterns,Gang of Four,1500.0,2,0

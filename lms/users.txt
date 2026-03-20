@@ -1,0 +1,2 @@
+ADMIN,admin@lms.com,admin123,System Admin
+BORROWER,user@lms.com,user123,John Doe,1500.0,false,500.0
